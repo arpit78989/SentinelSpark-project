@@ -8,35 +8,54 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 45 20% 98%;
+    --foreground: 120 25% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 120 25% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 120 25% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 120 45% 25%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 85 35% 85%;
+    --secondary-foreground: 120 25% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 85 25% 92%;
+    --muted-foreground: 120 15% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 45 85% 65%;
+    --accent-foreground: 120 25% 15%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 85 20% 88%;
+    --input: 85 20% 88%;
+    --ring: 120 45% 25%;
 
-    --radius: 0.5rem;
+    --success: 120 55% 35%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 45 95% 55%;
+    --warning-foreground: 120 25% 15%;
+
+    --herb-green: 120 45% 25%;
+    --earth-brown: 25 35% 45%;
+    --gold-accent: 45 85% 65%;
+    --forest-green: 140 55% 20%;
+    --sage-green: 85 25% 65%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--forest-green)));
+    --gradient-earth: linear-gradient(180deg, hsl(var(--sage-green)), hsl(var(--secondary)));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold-accent)), hsl(45 75% 75%));
+
+    --shadow-natural: 0 10px 30px -10px hsl(var(--primary) / 0.15);
+    --shadow-glow: 0 0 40px hsl(var(--gold-accent) / 0.3);
+
+    --radius: 0.75rem;
 
     --sidebar-background: 0 0% 98%;
 
