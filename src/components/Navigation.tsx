@@ -22,9 +22,16 @@ const Navigation = ({ activeView, onViewChange }: NavigationProps) => {
     <nav className="bg-card border-b border-border shadow-natural">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex items-center space-x-2">
-            <Leaf className="h-8 w-8 text-primary" />
-            <span className="text-xl font-bold text-foreground">HerbTrace</span>
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/lovable-uploads/dbf0651e-4c86-4b32-b1df-f1099ba78d56.png" 
+              alt="Sentinel Spark Logo" 
+              className="h-10 w-10"
+            />
+            <div className="flex flex-col">
+              <span className="text-xl font-bold text-foreground">Sentinel Spark</span>
+              <span className="text-sm text-muted-foreground">HerbTrace</span>
+            </div>
           </div>
           
           {/* Desktop Navigation */}
