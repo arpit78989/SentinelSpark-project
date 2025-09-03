@@ -19,6 +19,16 @@ const HeroSection = ({ onGetStarted }: HeroSectionProps) => {
       
       {/* Content */}
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+        {/* Team Name */}
+        <div className="mb-4">
+          <span className="text-lg md:text-xl font-light text-gold-accent/80 tracking-wider uppercase">
+            Presented by
+          </span>
+          <h2 className="text-3xl md:text-5xl font-black bg-gradient-to-r from-white via-gold-accent to-white bg-clip-text text-transparent tracking-tight">
+            SENTINEL SPARK
+          </h2>
+        </div>
+        
         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
           Blockchain-Powered
           <span className="block bg-gradient-to-r from-gold-accent to-yellow-300 bg-clip-text text-transparent">
